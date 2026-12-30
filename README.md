@@ -17,3 +17,4 @@ A Python-based CLI tool designed to evaluate password strength against modern en
    ```bash
    git clone https://github.com/abhimanyukokkarnikal/iam-password-analyzer.git
    cd iam-password-analyzer
+   python main.py
