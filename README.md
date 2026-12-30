@@ -9,7 +9,7 @@ A Python-based CLI tool designed to evaluate password strength against modern en
 - **Risk Assessment & Recommendations:** Outputs actionable IAM policy recommendations based on the calculated entropy threshold (Standard vs. Privileged accounts).
 
 ## 🛠️ Tech Stack
-- **Language:** Python 3.x
+- **Language:** Python 3.14.10
 - **Libraries:** `math`, `re` (Regular Expressions), `string`
 
 ## 🚀 How to Run
